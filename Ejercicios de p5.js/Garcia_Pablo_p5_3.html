@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica 3 - Figuras y rellenos</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+<script>
+function setup() {
+
+  // Fondo
+create canvas(200, 200);
+
+  // Paredes
+  stroke(100, 60, 30);
+  strokeWeight(2);
+  fill(230, 180, 120);
+  rect(40, 85, 120, 100);
+
+  // Puerta
+  stroke(90, 45, 20);
+  strokeWeight(2);
+  fill(120, 65, 35);
+  rect(80, 135, 40, 50);
+
+  // Manilla de la puerta
+  stroke(230, 190, 50);
+  strokeWeight(3);
+  point(112, 160);
+
+  // Ventana izquierda
+  stroke(100, 60, 30);
+  strokeWeight(2);
+  fill(120, 210, 240);
+  rect(50, 105, 25, 25);
+
+  // Divisiones de la ventana izquierda
+  strokeWeight(1);
+  line(62, 105, 62, 130);
+  line(50, 117, 75, 117);
+
+  // Ventana derecha
+  stroke(100, 60, 30);
+  strokeWeight(2);
+  fill(120, 210, 240);
+  rect(125, 105, 25, 25);
+
+  // Divisiones de la ventana derecha
+  strokeWeight(1);
+  line(137, 105, 137, 130);
+  line(125, 117, 150, 117);
+
+  // Tejado
+  stroke(90, 35, 25);
+  strokeWeight(2);
+  fill(170, 55, 45);
+  triangle(25, 90, 100, 25, 175, 90);
+}
+</script>
+</body>
+</html>

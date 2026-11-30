@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica 5 - Mi creación estática</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+<script>
+function setup() {
+  createCanvas(800, 600);
+  background(135, 206, 235);
+
+  // Sol
+  noStroke();
+  fill(255, 220, 0);
+  circle(680, 100, 90);
+
+  // Montaña izquierda
+  fill(100, 100, 100);
+  triangle(50, 400, 250, 100, 450, 400);
+
+  // Nieve montaña izquierda
+  fill(255);
+  triangle(190, 190, 250, 100, 310, 190);
+
+  // Montaña derecha
+  fill(120, 120, 120);
+  triangle(350, 400, 600, 130, 800, 400);
+
+  // Nieve montaña derecha
+  fill(255);
+  triangle(535, 200, 600, 130, 665, 200);
+
+  // Suelo
+  fill(60, 160, 70);
+  rect(0, 400, 800, 200);
+
+  
+ // Puente
+  stroke(90, 50, 20);
+  strokeWeight(12);
+  line(350, 350, 450, 350);
+
+  // Arco del puente
+  noFill();
+  stroke(110, 65, 30);
+  strokeWeight(10);
+  arc(400, 350, 100, 80, PI, 0);}
+</script>
+</body>
+</html>
