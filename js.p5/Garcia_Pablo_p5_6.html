@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica 6 - Mi póster</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+<script>
+function setup() {
+  createCanvas(800, 500);
+  background(20, 25, 50);
+  noStroke();
+
+  // Título
+  textSize(28);
+  textAlign(CENTER, TOP);
+  fill(0, 255, 200);
+  text("EL MUNDO DE LOS VIDEOJUEGOS", 320, 16);
+
+  // Subtítulo
+  textSize(16);
+  fill(255, 200, 0);
+  text("Diversión, aventuras y nuevos desafíos", 320, 52);
+
+  // Etiquetas próximas a las cuatro esquinas
+  textSize(12);
+  fill(255);
+
+  textAlign(LEFT, TOP);
+ 
+
+  textAlign(RIGHT, TOP);
+  
+
+  textAlign(LEFT, BOTTOM);
+ 
+
+  textAlign(RIGHT, BOTTOM);
+ 
+
+  // Centro geométrico indicado con números fijos
+  textAlign(CENTER, CENTER);
+  textSize(12);
+  fill(255, 100, 150);
+  text("¡QUE COMIENCE LA AVENTURA!", 320, 180);
+}
+</script>
+</body>
+</html>
